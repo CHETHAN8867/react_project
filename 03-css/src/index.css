@@ -1,0 +1,16 @@
+*{
+  margin: 0%;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: aliceblue;
+
+}
+html,body{
+  height: 100%;
+  width: 100%;
+
+}
+body{
+  background: #000;
+}

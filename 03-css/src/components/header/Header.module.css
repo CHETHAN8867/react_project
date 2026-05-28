@@ -1,0 +1,16 @@
+.head{
+    background: #1e8ac0;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    margin: 5px;
+    
+    
+}
+.btn{
+    background-color: chartreuse;
+    color: black;
+    padding: 10px 20px ;
+    border-radius: 5px;
+}

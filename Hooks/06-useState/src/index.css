@@ -1,0 +1,38 @@
+*{
+  margin: 0%;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: aliceblue;
+
+}
+html,body{
+  height: 100%;
+  width: 100%;
+
+}
+body{
+  background: #000;
+}
+button{
+  background-color: gray;
+  padding: 10px 20px;
+  margin: 20px;
+}
+h1{
+  background-color: rgb(79, 76, 76);
+  padding: 10px 30px;
+  margin: 30px;
+  width: fit-content;
+  
+}
+form{
+  margin: 10px;
+  padding: 10px 20px;
+    
+}
+form input{
+  background-color: azure;
+  border-radius: 5px;
+  color: red;
+}
